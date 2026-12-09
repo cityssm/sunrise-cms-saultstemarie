@@ -1,6 +1,6 @@
 {
   "name": "sunrise-cms-saultstemarie",
-  "version": "1.0.20261127",
+  "version": "1.0.20261209",
   "private": true,
   "description": "Sault Ste. Marie specific assets for use with Sunrise CMS.",
   "license": "MIT",
@@ -27,14 +27,14 @@
     "sunrise-cms"
   ],
   "dependencies": {
-    "sunrise-cms-customizations": "^0.0.2"
+    "sunrise-cms-customizations": "^0.0.3"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
     "cspell-cli": "^10.5.0",
     "editorconfig-checker": "^7.0.0",
-    "eslint-config-cityssm": "^62.1.0",
+    "eslint-config-cityssm": "^62.2.0",
     "markdownlint-cli2": "^0.24.2",
-    "prettier-config-cityssm": "^3.0.0"
+    "prettier-config-cityssm": "^3.0.1"
   }
 }
