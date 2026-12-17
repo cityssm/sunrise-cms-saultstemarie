@@ -30,7 +30,7 @@
     "sunrise-cms-customizations": "^0.0.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "cspell-cli": "^10.5.0",
     "editorconfig-checker": "^7.0.0",
     "eslint-config-cityssm": "^62.2.0",
